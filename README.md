@@ -6,7 +6,7 @@
 
 | 图标 | 软件 | 简介 | 平台 | 最新版本 | 体积 | 下载 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
-| <img src="apps/cove/assets/icon.png" width="36" alt="Cove" /> | [**Cove**](apps/cove/README.md) | 安静收存喜爱的影像与声音（B 站 / 抖音 / QQ 音乐原生下载器） | macOS 13+ (Universal) | `v1.0.0` | 19.0 MB | [下载安装包](https://github.com/baqimeilaoban/open_soft/raw/main/apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip) · [详情](apps/cove/README.md) |
+| <img src="apps/cove/assets/icon.png" width="36" alt="Cove" /> | [**Cove**](apps/cove/README.md) | 安静收存喜爱的影像与声音（B 站 / 抖音 / QQ 音乐原生下载器） | macOS 13+ (Universal) | `v1.0.0` | 19.1 MB | [下载安装包](https://github.com/baqimeilaoban/open_soft/raw/main/apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip) · [详情](apps/cove/README.md) |
 
 ---
 

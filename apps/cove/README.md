@@ -14,11 +14,11 @@
 
 ## 下载
 
-- **macOS 通用安装包（arm64 + x86_64）**：[Cove-macOS-v1.0.0.zip](https://github.com/baqimeilaoban/open_soft/raw/main/apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip)（19.0 MB）
+- **macOS 通用安装包（arm64 + x86_64）**：[Cove-macOS-v1.0.0.zip](https://github.com/baqimeilaoban/open_soft/raw/main/apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip)（19.1 MB）
 - **SHA-256 校验文件**：[Cove-macOS-v1.0.0.zip.sha256](releases/v1.0.0/Cove-macOS-v1.0.0.zip.sha256)
 
 ```text
-SHA-256: b5d16d38514c7c261069852fd266ef099353f97e0f81b4d568e7862f939373ac
+SHA-256: 666e71fa70df429d2323b81899e1a58b3b3f25bb6b6e40db763b4edf4e5dd1fb
 ```
 
 ### 安装说明
@@ -37,4 +37,4 @@ xattr -cr /Applications/Cove.app
 - **全新界面与流体交互**：采用苹果原生毛玻璃侧栏、陶瓷浮起卡片与定制 3D 配图，支持丝滑切页与弹簧微动效。
 - **多平台视频与音乐下载**：支持哔哩哔哩高清视频（含分 P、字幕与弹幕）、抖音无水印视频/图文，以及 QQ 音乐无损音频与歌单。
 - **多线程分片加速引擎**：内置 HTTP Range 多分片并发下载与 B 站 UPOS CDN 节点优选，突破单连接限速。
-- **沉浸式内容库与自动化**：内置 3D 动态收藏夹与 16:9 封面画廊，支持多平台登录态持久化、剪贴板链接识别及本机 MCP 服务。
+- **原生扫码登录与内容库**：三平台统一极简原生扫码卡片（抖音支持后台无感预热秒开），内置 3D 动态收藏夹、剪贴板识别及本机 MCP 服务。
