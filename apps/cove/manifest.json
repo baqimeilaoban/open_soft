@@ -1,0 +1,28 @@
+{
+  "id": "cove",
+  "name": "Cove",
+  "tagline": "安静收存喜爱的影像与声音",
+  "version": "1.0.0",
+  "tag": "cove-v1.0.0",
+  "sourceRepository": "https://github.com/baqimeilaoban/cove",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "cove-v1.0.0",
+      "platform": "macOS",
+      "minOS": "13.0",
+      "architectures": ["arm64", "x86_64"],
+      "fileName": "Cove-macOS-v1.0.0.zip",
+      "filePath": "apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip",
+      "downloadUrl": "https://github.com/baqimeilaoban/open_soft/raw/main/apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip",
+      "sizeBytes": 19927417,
+      "sha256": "b5d16d38514c7c261069852fd266ef099353f97e0f81b4d568e7862f939373ac",
+      "notes": [
+        "全新界面与流体交互：采用苹果原生毛玻璃侧栏、陶瓷浮起卡片与定制 3D 配图，支持丝滑切页与弹簧微动效。",
+        "多平台视频与音乐下载：支持哔哩哔哩高清视频（含分 P、字幕与弹幕）、抖音无水印视频/图文，以及 QQ 音乐无损音频与歌单。",
+        "多线程分片加速引擎：内置 HTTP Range 多分片并发下载与 B 站 UPOS CDN 节点优选，突破单连接限速。",
+        "沉浸式内容库与自动化：内置 3D 动态收藏夹与 16:9 封面画廊，支持多平台登录态持久化、剪贴板链接识别及本机 MCP 服务。"
+      ]
+    }
+  ]
+}
