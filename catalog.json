@@ -6,7 +6,7 @@
       "id": "cove",
       "name": "Cove",
       "tagline": "安静收存喜爱的影像与声音",
-      "latestVersion": "1.11.3",
+      "latestVersion": "1.11.4",
       "platforms": ["macOS"],
       "manifest": "apps/cove/manifest.json",
       "readme": "apps/cove/README.md",

@@ -6,7 +6,7 @@
 
 **安静收存喜爱的影像与声音** —— 原生 SwiftUI + Rust 打造的 macOS 影音下载工具。
 
-**当前版本 v1.11.3**，支持 macOS 13.0 及以上版本。
+**当前版本 v1.11.4**，支持 macOS 13.0 及以上版本。
 
 ## 下载
 
@@ -14,8 +14,8 @@
 
 | Mac 类型 | 安装包 | 大小 | 校验文件 |
 | --- | --- | ---: | --- |
-| Apple Silicon（arm64） | [Cove-macOS-arm64-v1.11.3.zip](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-arm64-v1.11.3.zip) | 12.7 MiB | [SHA-256](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-arm64-v1.11.3.zip.sha256) |
-| Intel（x86_64） | [Cove-macOS-x86_64-v1.11.3.zip](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-x86_64-v1.11.3.zip) | 13.2 MiB | [SHA-256](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-x86_64-v1.11.3.zip.sha256) |
+| Apple Silicon（arm64） | [Cove-macOS-arm64-v1.11.4.zip](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.4/Cove-macOS-arm64-v1.11.4.zip) | 13.2 MiB | [SHA-256](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.4/Cove-macOS-arm64-v1.11.4.zip.sha256) |
+| Intel（x86_64） | [Cove-macOS-x86_64-v1.11.4.zip](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.4/Cove-macOS-x86_64-v1.11.4.zip) | 13.7 MiB | [SHA-256](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.4/Cove-macOS-x86_64-v1.11.4.zip.sha256) |
 
 ### 安装说明
 
@@ -25,11 +25,17 @@
 
 ```bash
 # Apple Silicon
-shasum -a 256 -c Cove-macOS-arm64-v1.11.3.zip.sha256
+shasum -a 256 -c Cove-macOS-arm64-v1.11.4.zip.sha256
 
 # Intel
-shasum -a 256 -c Cove-macOS-x86_64-v1.11.3.zip.sha256
+shasum -a 256 -c Cove-macOS-x86_64-v1.11.4.zip.sha256
 ```
+
+## v1.11.4 更新内容
+
+- Cove 换上海鹦图标，Dock、访达、侧栏和「关于」页使用同一套标识。
+- 下载管理、视频解析、视频内容库和歌单的空白页面换上了对应的海鹦插图。
+- 保留原有下载记录、设置和登录数据。
 
 ## v1.11.3 更新内容
 

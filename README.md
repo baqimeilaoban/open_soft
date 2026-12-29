@@ -6,7 +6,7 @@
 
 | 图标 | 软件 | 简介 | 平台 | 最新版本 | 体积 | 下载 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
-| <img src="apps/cove/assets/icon.png" width="36" alt="Cove" /> | [**Cove**](apps/cove/README.md) | 哔哩哔哩、抖音、QQ 音乐、网易云音乐与网盘下载工具 | macOS 13+ | `v1.11.3` | 12.7 / 13.2 MiB | [Apple Silicon](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-arm64-v1.11.3.zip) · [Intel](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-x86_64-v1.11.3.zip) · [详情](apps/cove/README.md) |
+| <img src="apps/cove/assets/icon.png" width="36" alt="Cove" /> | [**Cove**](apps/cove/README.md) | 哔哩哔哩、抖音、QQ 音乐、网易云音乐与网盘下载工具 | macOS 13+ | `v1.11.4` | 13.2 / 13.7 MiB | [Apple Silicon](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.4/Cove-macOS-arm64-v1.11.4.zip) · [Intel](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.4/Cove-macOS-x86_64-v1.11.4.zip) · [详情](apps/cove/README.md) |
 
 ---
 
