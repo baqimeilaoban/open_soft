@@ -6,31 +6,38 @@
 
 **安静收存喜爱的影像与声音** —— 原生 SwiftUI + Rust 打造的 macOS 影音下载工具。
 
-- **源码仓库**：[baqimeilaoban/cove](https://github.com/baqimeilaoban/cove)
-- **当前版本**：`v1.0.0`
-- **系统要求**：macOS 13.0 及以上（Apple Silicon + Intel 通用版）
-
----
+**当前版本 v1.11.3**，支持 macOS 13.0 及以上版本。
 
 ## 下载
 
-- **macOS 通用安装包（arm64 + x86_64）**：[Cove-macOS-v1.0.0.zip](https://github.com/baqimeilaoban/open_soft/raw/main/apps/cove/releases/v1.0.0/Cove-macOS-v1.0.0.zip)（19.1 MB）
-- **SHA-256 校验文件**：[Cove-macOS-v1.0.0.zip.sha256](releases/v1.0.0/Cove-macOS-v1.0.0.zip.sha256)
+打开苹果菜单 →「关于本机」。如果「芯片」显示 Apple M 系列，请选 Apple Silicon。如果「处理器」显示 Intel，请选 Intel。
 
-```text
-SHA-256: 666e71fa70df429d2323b81899e1a58b3b3f25bb6b6e40db763b4edf4e5dd1fb
-```
+| Mac 类型 | 安装包 | 大小 | 校验文件 |
+| --- | --- | ---: | --- |
+| Apple Silicon（arm64） | [Cove-macOS-arm64-v1.11.3.zip](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-arm64-v1.11.3.zip) | 12.7 MiB | [SHA-256](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-arm64-v1.11.3.zip.sha256) |
+| Intel（x86_64） | [Cove-macOS-x86_64-v1.11.3.zip](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-x86_64-v1.11.3.zip) | 13.2 MiB | [SHA-256](https://raw.githubusercontent.com/baqimeilaoban/open_soft/main/apps/cove/releases/v1.11.3/Cove-macOS-x86_64-v1.11.3.zip.sha256) |
 
 ### 安装说明
 
-1. 下载并解压 `Cove-macOS-v1.0.0.zip`，将 `Cove.app` 拖入「应用程序」目录（`/Applications`）。
-2. 如首次打开提示「已损坏」或「无法验证开发者」（未经过 Apple 公证的开源本地签名包常见提示），在终端执行一次以下命令后即可正常打开：
+1. 下载对应的 ZIP 和校验文件，放在同一个目录。在该目录打开终端，执行下方对应的命令，确认结果为 `OK`。
+2. 解压 ZIP，将 `Cove.app` 拖入「应用程序」。升级时请先退出旧版。原有下载历史、设置和登录数据会保留。
+3. 两个安装包均使用临时签名，未经 Apple 公证。若 macOS 提示无法验证开发者，请先确认来源和校验结果，再到「系统设置 → 隐私与安全性」选择「仍要打开」。
 
 ```bash
-xattr -cr /Applications/Cove.app
+# Apple Silicon
+shasum -a 256 -c Cove-macOS-arm64-v1.11.3.zip.sha256
+
+# Intel
+shasum -a 256 -c Cove-macOS-x86_64-v1.11.3.zip.sha256
 ```
 
----
+## v1.11.3 更新内容
+
+- 修复 macOS 15 下窗口反复更新布局约束导致的闪退，切换页面时保留搜索内容和焦点。
+- 新增网易云音乐扫码登录、音乐首页、榜单和个人歌单，支持与 QQ 音乐聚合搜索。
+- 支持跨平台歌单匹配和本地歌曲收藏。匹配结果保存在本机，不修改线上歌单。
+- 改进百度网盘会话恢复和哔哩哔哩登录体验。
+- Apple Silicon 和 Intel 分开打包，下载时只需选择本机对应的版本。
 
 ## v1.0.0 更新内容
 
